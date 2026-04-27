@@ -4,30 +4,30 @@ import allure
 from playwright.sync_api import expect
 import re
 
-PORTAL_URL = "https://infinity-ai-admin-ui-22967753267.us-central1.run.app/login"
+PORTAL_URL = ""
 DASHBOARD_URL = re.compile(r".*/admin/infinity-ai/users")
 
 # --- Test Data ---
 # Storing data in dictionaries makes it easy to manage and change later.
 ORIGINAL_DATA = {
-    "email": "sneh666@gmail.com",
-    "username": "sneh666",
-    "password": "123",
-    "phone": "1234567889"
+    "email": "",
+    "username": "",
+    "password": "",
+    "phone": ""
 }
 
 MODIFIED_DATA = {
-    "email": "sneh6666@gmail.com",
-    "username": "sneh6666",
-    "password": "1234", 
-    "phone": "12345678899"
+    "email": "",
+    "username": "",
+    "password": "", 
+    "phone": ""
 }
 
 def login_to_admin(page):
     """Helper function to perform login."""
     page.goto(PORTAL_URL)
-    page.get_by_role("textbox", name="User Name").fill("admin")
-    page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt5")
+    page.get_by_role("textbox", name="User Name").fill("")
+    page.get_by_role("textbox", name="Password").fill("")
     page.get_by_role("button", name="Login").click()
     expect(page).to_have_url(DASHBOARD_URL, timeout=10000)
 

@@ -11,19 +11,19 @@ from email.header import decode_header
 import time
 
 # --- Configurations ---
-PORTAL_URL = "https://infinity-ai-admin-ui-22967753267.us-central1.run.app/login"
+PORTAL_URL = ""
 DASHBOARD_URL = re.compile(r".*/admin/infinity-ai/users")
 
 # Email Configurations
-GMAIL_USER = "chandresh.bhati@hammoq.com"
-GMAIL_APP_PASSWORD = "kafrrktiwcxhsqty" # Remember to replace this with your actual App Password
+GMAIL_USER = ""
+GMAIL_APP_PASSWORD = "" # Remember to replace this with your actual App Password
 
 def login_to_admin(page):
     """Helper function to perform login on the admin portal."""
     page.goto(PORTAL_URL)
     page.get_by_role("textbox", name="User Name").click()
-    page.get_by_role("textbox", name="User Name").fill("admin")
-    page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt5")
+    page.get_by_role("textbox", name="User Name").fill("")
+    page.get_by_role("textbox", name="Password").fill("")
     page.get_by_role("button", name="Login").click()
     expect(page).to_have_url(DASHBOARD_URL, timeout=10000)
 

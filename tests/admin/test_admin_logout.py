@@ -20,8 +20,8 @@ def test_admin_logout(clean_browser):
     
     with allure.step("Step 1: Log in to the admin dashboard"):
         page.goto(PORTAL_URL)
-        page.get_by_role("textbox", name="User Name").fill("admin")
-        page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt5")
+        page.get_by_role("textbox", name="User Name").fill("")
+        page.get_by_role("textbox", name="Password").fill("")
         page.get_by_role("button", name="Login").click()
         
         # Wait for dashboard to load completely

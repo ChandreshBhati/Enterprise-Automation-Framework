@@ -12,8 +12,8 @@ def admin_token():
     
     # Postman body tab
     payload = {
-        "username": "admin",
-        "password": "29f3%(vWaJHXJqT],sUFddt5"
+        "username": "",
+        "password": ""
     }
     
     # Request send

@@ -6,15 +6,15 @@ import os
 
 def send_automation_report(report_path, recipients):
     # --- CONFIGURATION ---
-    sender_email = "chandresh.bhati@hammoq.com"  # Replace with your email
+    sender_email = ""  # Replace with your email
     # IMPORTANT: Do not use your standard password. Use an "App Password" (see instructions below)
-    sender_password = "kafrrktiwcxhsqty" 
+    sender_password = "" 
     
     # Create the email message
     msg = MIMEMultipart()
     msg['From'] = sender_email
     msg['To'] = ", ".join(recipients)
-    msg['Subject'] = "Infinity AI Automation Test Report"
+    msg['Subject'] = "Automation Test Report"
 
    # --- HTML Email Body ---
     html_body = """
@@ -23,7 +23,7 @@ def send_automation_report(report_path, recipients):
         <div style="max-width: 600px; margin: auto; background-color: #ffffff; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
           
           <div style="background-color: #2563EB; color: white; padding: 25px; text-align: center;">
-            <h2 style="margin: 0; font-size: 24px; font-weight: 600;">Infinity AI Report </h2>
+            <h2 style="margin: 0; font-size: 24px; font-weight: 600;">Automation Report </h2>
           </div>
           
           <div style="padding: 30px; color: #4b5563; line-height: 1.6; font-size: 16px;">

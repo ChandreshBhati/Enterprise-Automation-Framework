@@ -13,8 +13,8 @@ PORTAL_URL = "https://infinity-ai-admin-ui-22967753267.us-central1.run.app/login
 DASHBOARD_URL = re.compile(r".*/admin/infinity-ai/users")
 
 # Email Configurations
-GMAIL_USER = "chandresh.bhati@hammoq.com"
-GMAIL_APP_PASSWORD = "kafrrktiwcxhsqty" # Use an app-specific password for security
+GMAIL_USER = ""
+GMAIL_APP_PASSWORD = "" # Use an app-specific password for security
 
 def login_to_admin(page):
     """Helper function to perform login."""

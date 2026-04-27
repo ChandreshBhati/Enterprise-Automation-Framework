@@ -5,13 +5,13 @@ import re
 import os
 
 # --- Constants ---
-PORTAL_URL = "https://infinity-ai-admin-ui-22967753267.us-central1.run.app/login"
+PORTAL_URL = ""
 
 def login_to_admin(page):
     """Helper function to perform login on the admin portal."""
     page.goto(PORTAL_URL)
-    page.get_by_role("textbox", name="User Name").fill("admin")
-    page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt5")
+    page.get_by_role("textbox", name="User Name").fill("")
+    page.get_by_role("textbox", name="Password").fill("")
     page.get_by_role("button", name="Login").click()
     
     # Wait for dashboard to load safely 

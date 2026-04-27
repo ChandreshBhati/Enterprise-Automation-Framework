@@ -4,14 +4,14 @@ import allure
 from playwright.sync_api import expect
 import re
 
-PORTAL_URL = "https://infinity-ai-admin-ui-22967753267.us-central1.run.app/login"
+PORTAL_URL = ""
 DASHBOARD_URL = re.compile(r".*/admin/infinity-ai/users")
 
 def login_to_admin(page):
     """Helper function to perform login."""
     page.goto(PORTAL_URL)
-    page.get_by_role("textbox", name="User Name").fill("admin")
-    page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt5")
+    page.get_by_role("textbox", name="User Name").fill("")
+    page.get_by_role("textbox", name="Password").fill("")
     page.get_by_role("button", name="Login").click()
     expect(page).to_have_url(DASHBOARD_URL, timeout=5000)
 
@@ -37,7 +37,7 @@ def test_admin_user_activation_toggle(clean_browser):
         page.wait_for_timeout(2000) # Wait for the table to filter the results
 
         # Verifying user details in the table
-        expect(page.get_by_text("sneh666@gmail.com")).to_be_visible(timeout=5000)
+        expect(page.get_by_text("")).to_be_visible(timeout=5000)
         expect(page.get_by_text("HammoqTech65")).to_be_visible()
 
     with allure.step("Step 3: Test user deactivation"):

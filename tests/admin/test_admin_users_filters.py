@@ -7,14 +7,14 @@ import allure
 from playwright.sync_api import expect
 import re
 
-PORTAL_URL = "https://infinity-ai-admin-ui-22967753267.us-central1.run.app/login"
+PORTAL_URL = ""
 DASHBOARD_URL = re.compile(r".*/admin/infinity-ai/users")
 
 def login_to_admin(page):
     """Helper function to perform login."""
     page.goto(PORTAL_URL)
-    page.get_by_role("textbox", name="User Name").fill("admin")
-    page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt5")
+    page.get_by_role("textbox", name="User Name").fill("")
+    page.get_by_role("textbox", name="Password").fill("")
     page.get_by_role("button", name="Login").click()
     expect(page).to_have_url(DASHBOARD_URL, timeout=10000)
 
@@ -33,7 +33,7 @@ def test_admin_user_search(clean_browser):
 
     with allure.step("Step 2: Search for user 'sneh65@gmail.com'"):
         search_box = page.get_by_role("textbox", name="Search for users...")
-        search_box.fill("sneh65@gmail.com")
+        search_box.fill("")
         search_box.press("Enter")
         page.wait_for_timeout(2000) # Wait for search results to load
 

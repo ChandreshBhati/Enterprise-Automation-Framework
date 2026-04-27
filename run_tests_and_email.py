@@ -25,10 +25,10 @@ def main():
     report_file_path = "./allure-report/complete.html"
     
     team_emails = [
-        "chandresh.bhati@hammoq.com", 
-        "madhusudan@hammoq.com", 
-        "chandreshbhati0011@gmail.com",
-        "kishan@hammoq.com"
+        "", 
+        "", 
+        "",
+        ""
     ]
     
     if os.path.exists(report_file_path):

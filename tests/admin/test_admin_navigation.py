@@ -7,7 +7,7 @@ from playwright.sync_api import expect
 import re
 
 # Login URL
-PORTAL_URL = "https://infinity-ai-admin-ui-22967753267.us-central1.run.app/login"
+PORTAL_URL = ""
 
 # --- Allure Decorators ---
 @allure.epic("Admin Portal")

@@ -23,8 +23,8 @@ def test_admin_successful_login(clean_browser):
         page.wait_for_load_state("load")
     
     with allure.step("Fill correct username and password"):
-        page.get_by_role("textbox", name="User Name").fill("admin")
-        page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt5")
+        page.get_by_role("textbox", name="User Name").fill("")
+        page.get_by_role("textbox", name="Password").fill("")
     
     with allure.step("Click Login button"):
         page.get_by_role("button", name="Login").click()
@@ -40,8 +40,8 @@ def test_admin_invalid_login(clean_browser):
         page.wait_for_load_state("load")
     
     with allure.step("Fill correct username but WRONG password"):
-        page.get_by_role("textbox", name="User Name").fill("admin")
-        page.get_by_role("textbox", name="Password").fill("29f3%(vWaJHXJqT],sUFddt51") # Intentionally wrong
+        page.get_by_role("textbox", name="User Name").fill("")
+        page.get_by_role("textbox", name="Password").fill("") # Intentionally wrong
     
     with allure.step("Click Login button"):
         page.get_by_role("button", name="Login").click()
