@@ -1,0 +1,4 @@
+
+[API Setup] Generating Admin Token...
+
+Success! Credits were successfully approved for the test user.
